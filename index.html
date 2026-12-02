@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>F1 Championship Scorecard 2026</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101014;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #e10600;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 35px;
+    letter-spacing: 3px;
+}
+
+nav {
+    background: #222;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff3028;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.hero {
+    background: linear-gradient(120deg, #e10600, #510000);
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+section {
+    margin-top: 35px;
+}
+
+h2.section-title {
+    border-left: 5px solid #e10600;
+    padding-left: 12px;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #202026;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: #e10600;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #38383e;
+}
+
+tr:hover {
+    background: #333;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.team {
+    background: #222229;
+    padding: 20px;
+    border-radius: 9px;
+    border-left: 4px solid #e10600;
+}
+
+.team h3 {
+    margin-bottom: 12px;
+    color: #ff4840;
+}
+
+.team p {
+    margin: 7px 0;
+    color: #ddd;
+}
+
+.race {
+    background: #222229;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.race strong {
+    color: #ff4840;
+}
+
+footer {
+    text-align: center;
+    background: #222;
+    padding: 25px;
+    margin-top: 50px;
+    color: #aaa;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    td, th {
+        padding: 9px 6px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🏎 FORMULA 1</h1>
+    <p>2026 WORLD CHAMPIONSHIP</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#drivers">Drivers</a>
+    <a href="#teams">Teams</a>
+    <a href="#scorecard">Scorecard</a>
+    <a href="#schedule">Schedule</a>
+</nav>
+
+<div class="container">
+
+<div class="hero" id="home">
+    <h2>ABU DHABI GRAND PRIX</h2>
+    <p>Round 23 | 4 - 6 December 2026</p>
+    <p>Yas Marina Circuit</p>
+    <h2>6 DECEMBER | 6:30 PM IST</h2>
+</div>
+
+<!-- DRIVER STANDINGS -->
+
+<section id="scorecard">
+<h2 class="section-title">🏆 Driver Championship</h2>
+
+<table>
+<tr>
+    <th>Position</th>
+    <th>Driver</th>
+    <th>Team</th>
+    <th>Points</th>
+</tr>
+
+<tr><td>1</td><td>Kimi Antonelli</td><td>Mercedes</td><td>427</td></tr>
+<tr><td>2</td><td>Max Verstappen</td><td>Red Bull</td><td>316</td></tr>
+<tr><td>3</td><td>George Russell</td><td>Mercedes</td><td>282</td></tr>
+<tr><td>4</td><td>Lewis Hamilton</td><td>Ferrari</td><td>275</td></tr>
+<tr><td>5</td><td>Lando Norris</td><td>McLaren</td><td>274</td></tr>
+
+</table>
+<p style="color:#aaa; margin-top:10px;">
+Top five standings after Round 22, Qatar.
+</p>
+</section>
+
+<!-- TEAM STANDINGS -->
+
+<section>
+<h2 class="section-title">🏆 Constructor Championship</h2>
+
+<table>
+<tr>
+    <th>Position</th>
+    <th>Team</th>
+    <th>Points</th>
+</tr>
+<tr><td>1</td><td>Mercedes</td><td>709</td></tr>
+<tr><td>2</td><td>Ferrari</td><td>531</td></tr>
+<tr><td>3</td><td>Red Bull</td><td>456</td></tr>
+<tr><td>4</td><td>McLaren</td><td>456</td></tr>
+<tr><td>5</td><td>Racing Bulls</td><td>116</td></tr>
+</table>
+<p style="color:#aaa; margin-top:10px;">
+Top five standings after Round 22.
+</p>
+</section>
+
+<!-- ALL TEAMS -->
+
+<section id="teams">
+<h2 class="section-title">🏁 F1 Teams & Drivers</h2>
+
+<div class="team-grid">
+
+<div class="team">
+<h3>Mercedes</h3>
+<p>George Russell</p>
+<p>Kimi Antonelli</p>
+</div>
+
+<div class="team">
+<h3>Ferrari</h3>
+<p>Charles Leclerc</p>
+<p>Lewis Hamilton</p>
+</div>
+
+<div class="team">
+<h3>Red Bull Racing</h3>
+<p>Max Verstappen</p>
+<p>Isack Hadjar</p>
+</div>
+
+<div class="team">
+<h3>McLaren</h3>
+<p>Lando Norris</p>
+<p>Oscar Piastri</p>
+</div>
+
+<div class="team">
+<h3>Racing Bulls</h3>
+<p>Liam Lawson</p>
+<p>Arvid Lindblad</p>
+</div>
+
+<div class="team">
+<h3>Alpine</h3>
+<p>Pierre Gasly</p>
+<p>Franco Colapinto</p>
+</div>
+
+<div class="team">
+<h3>Haas</h3>
+<p>Oliver Bearman</p>
+<p>Rafael Camara</p>
+</div>
+
+<div class="team">
+<h3>Audi</h3>
+<p>Nico Hulkenberg</p>
+<p>Gabriel Bortoleto</p>
+</div>
+
+<div class="team">
+<h3>Williams</h3>
+<p>Carlos Sainz</p>
+<p>Alexander Albon</p>
+</div>
+
+<div class="team">
+<h3>Aston Martin</h3>
+<p>Fernando Alonso</p>
+<p>Lance Stroll</p>
+</div>
+
+<div class="team">
+<h3>Cadillac</h3>
+<p>Sergio Perez</p>
+<p>Valtteri Bottas</p>
+</div>
+
+</div>
+</section>
+
+<!-- RACE SCHEDULE -->
+
+<section id="schedule">
+<h2 class="section-title">📅 Next Race Schedule (IST)</h2>
+
+<div class="race">
+    <span><strong>FRIDAY 4 DEC</strong> - Practice 1</span>
+    <span>3:00 PM</span>
+</div>
+
+<div class="race">
+    <span><strong>FRIDAY 4 DEC</strong> - Practice 2</span>
+    <span>6:30 PM</span>
+</div>
+
+<div class="race">
+    <span><strong>SATURDAY 5 DEC</strong> - Practice 3</span>
+    <span>4:00 PM</span>
+</div>
+
+<div class="race">
+    <span><strong>SATURDAY 5 DEC</strong> - Qualifying</span>
+    <span>7:30 PM</span>
+</div>
+
+<div class="race">
+    <span><strong>SUNDAY 6 DEC</strong> - GRAND PRIX</span>
+    <span>6:30 PM</span>
+</div>
+
+</section>
+
+</div>
+
+<footer>
+    <h3>FORMULA 1 2026</h3>
+    <p>Designed by F1 Racing Fans 🏎</p>
+    <p>Unofficial fan-made scorecard website</p>
+</footer>
+
+</body>
+</html>
